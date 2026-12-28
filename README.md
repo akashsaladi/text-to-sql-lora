@@ -134,4 +134,4 @@ The trained adapter is in [Releases](https://github.com/akashsaladi/text-to-sql-
 
 ## License
 
-No license chosen yet. Please ask before reusing the code.
+The code is under the [MIT License](LICENSE). The base model and dataset keep their own Apache 2.0 licenses.
