@@ -1,0 +1,54 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "gpu": "Tesla T4",
+  "train_examples": 9996,
+  "test_examples": 500,
+  "train_minutes": 24.0,
+  "before": {
+    "runs_%": 91.8,
+    "correct_%": 62.0
+  },
+  "after": {
+    "runs_%": 97.8,
+    "correct_%": 77.0
+  },
+  "newly_correct": 86,
+  "newly_wrong": 11,
+  "by_query_type": {
+    "basic SQL": {
+      "questions": 286,
+      "before_%": 78.3,
+      "after_%": 87.1
+    },
+    "aggregation": {
+      "questions": 103,
+      "before_%": 40.8,
+      "after_%": 65.0
+    },
+    "single join": {
+      "questions": 58,
+      "before_%": 48.3,
+      "after_%": 74.1
+    },
+    "window functions": {
+      "questions": 18,
+      "before_%": 5.6,
+      "after_%": 27.8
+    },
+    "subqueries": {
+      "questions": 18,
+      "before_%": 50.0,
+      "after_%": 55.6
+    },
+    "multiple_joins": {
+      "questions": 13,
+      "before_%": 38.5,
+      "after_%": 69.2
+    },
+    "set operations": {
+      "questions": 4,
+      "before_%": 25.0,
+      "after_%": 50.0
+    }
+  }
+}
