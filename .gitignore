@@ -1,0 +1,6 @@
+# large files are attached to the GitHub release
+*.zip
+adapter/
+text2sql_output/
+.ipynb_checkpoints/
+__pycache__/
