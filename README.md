@@ -8,6 +8,9 @@
 [![Download the model](https://img.shields.io/badge/Trained%20model-v1.0-2a78d6)](https://github.com/akashsaladi/text-to-sql-lora/releases/tag/v1.0)
 [![Base model](https://img.shields.io/badge/Base-Qwen2.5--Coder--1.5B-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct)
 
+[![Star this repo](https://img.shields.io/badge/Star-this%20repo-lightgrey?style=social&logo=github)](https://github.com/akashsaladi/text-to-sql-lora)
+[![Follow @akashsaladi](https://img.shields.io/badge/Follow-@akashsaladi-lightgrey?style=social&logo=github)](https://github.com/akashsaladi)
+
 [Results](#results) •
 [How it works](#how-it-works) •
 [Quick start](#quick-start) •
