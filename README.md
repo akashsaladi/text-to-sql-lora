@@ -4,12 +4,12 @@
 
 **A small language model, fine-tuned on a free GPU, that turns English questions into SQL**
 
+[![Follow @akashsaladi](https://img.shields.io/badge/Follow-@akashsaladi-181717?style=for-the-badge&logo=github)](https://github.com/akashsaladi)
+[![Star this repo](https://img.shields.io/badge/Star-this%20repo-e3b341?style=for-the-badge&logo=github)](https://github.com/akashsaladi/text-to-sql-lora)
+
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/akashsaladi/text-to-sql-lora/blob/main/notebooks/text_to_sql_autosave.ipynb)
 [![Download the model](https://img.shields.io/badge/Trained%20model-v1.0-2a78d6)](https://github.com/akashsaladi/text-to-sql-lora/releases/tag/v1.0)
 [![Base model](https://img.shields.io/badge/Base-Qwen2.5--Coder--1.5B-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct)
-
-[![Star this repo](https://img.shields.io/badge/Star-this%20repo-lightgrey?style=social&logo=github)](https://github.com/akashsaladi/text-to-sql-lora)
-[![Follow @akashsaladi](https://img.shields.io/badge/Follow-@akashsaladi-lightgrey?style=social&logo=github)](https://github.com/akashsaladi)
 
 [Results](#results) •
 [How it works](#how-it-works) •
